@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 410" width="300" height="410">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#56C4EC"/>
+      <stop offset=".55" stop-color="#3C8FDA"/>
+      <stop offset="1" stop-color="#2B57B5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="150" cy="215" r="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD45E"/>
+      <stop offset="1" stop-color="#F0A92B"/>
+    </linearGradient>
+    <path id="spark" d="M0 -10 C1.2 -2.4 2.4 -1.2 10 0 C2.4 1.2 1.2 2.4 0 10 C-1.2 2.4 -2.4 1.2 -10 0 C-2.4 -1.2 -1.2 -2.4 0 -10Z"/>
+
+    <!-- bow, knot at (52,34) -->
+    <g id="bow">
+      <path d="M52 34 C40 10, 8 4, 6 24 C4 42, 32 44, 52 34Z" fill="#F7C445" stroke="#D88F1F" stroke-width="2.2"/>
+      <path d="M52 34 C64 10, 96 4, 98 24 C100 42, 72 44, 52 34Z" fill="#F7C445" stroke="#D88F1F" stroke-width="2.2"/>
+      <path d="M22 22 C28 16, 40 22, 46 30" fill="none" stroke="#FFE08A" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M82 22 C76 16, 64 22, 58 30" fill="none" stroke="#FFE08A" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M49 36 L38 62 L45 60 L49 66 L55 38Z" fill="#F0B030" stroke="#D88F1F" stroke-width="2"/>
+      <path d="M55 36 L66 62 L59 60 L55 66 L49 38Z" fill="#F0B030" stroke="#D88F1F" stroke-width="2"/>
+      <ellipse cx="52" cy="34" rx="9" ry="8" fill="#FFCF4F" stroke="#D88F1F" stroke-width="2.2"/>
+    </g>
+
+    <!-- gold ribbon pieces shared by every box (box geometry: lid top at y 0..15, body to y 120) -->
+    <g id="ribbon">
+      <rect x="44" y="15" width="16" height="105" fill="url(#gold)"/>
+      <polygon points="44,15 60,15 90,0 74,0" fill="#FFDB72"/>
+      <polygon points="10.5,9.75 114.5,9.75 123.5,5.25 19.5,5.25" fill="#FFDB72"/>
+      <polygon points="116,9 122,6 122,26 116,29" fill="#D9962A"/>
+      <polygon points="109,29 115,26 115,111 109,114" fill="#D9962A"/>
+      <use href="#bow" transform="translate(35.8,-13) scale(.6)"/>
+    </g>
+
+    <g id="box-deep">
+      <polygon points="97,35 127,20 127,105 97,120" fill="#1F4FA6"/>
+      <rect x="7" y="35" width="90" height="85" fill="#2A66C6"/>
+      <polygon points="104,15 134,0 134,20 104,35" fill="#2C67C3"/>
+      <rect x="0" y="15" width="104" height="20" fill="#3E86DF"/>
+      <polygon points="0,15 30,0 134,0 104,15" fill="#6DAAEE"/>
+      <rect x="7" y="35" width="90" height="4" fill="#1E4E9F" opacity=".45"/>
+      <use href="#ribbon"/>
+    </g>
+
+    <g id="box-light">
+      <polygon points="97,35 127,20 127,105 97,120" fill="#6FB6DE"/>
+      <rect x="7" y="35" width="90" height="85" fill="#98D3EF"/>
+      <polygon points="104,15 134,0 134,20 104,35" fill="#82C4E8"/>
+      <rect x="0" y="15" width="104" height="20" fill="#AEDFF4"/>
+      <polygon points="0,15 30,0 134,0 104,15" fill="#D6F1FB"/>
+      <rect x="7" y="35" width="90" height="4" fill="#5FA6D2" opacity=".5"/>
+      <use href="#ribbon"/>
+    </g>
+  </defs>
+
+  <rect width="300" height="410" fill="url(#bg)"/>
+  <circle cx="150" cy="215" r="120" fill="url(#glow)"/>
+
+  <!-- floating gifts, some cut off by the card edge -->
+  <use href="#box-light" transform="translate(-46,92) rotate(-14) scale(.72)"/>
+  <use href="#box-light" transform="translate(222,150) rotate(16) scale(.62)"/>
+  <use href="#box-light" transform="translate(256,322) rotate(-18) scale(.7)"/>
+  <use href="#box-light" transform="translate(-30,262) rotate(12) scale(.5)"/>
+
+  <!-- main gift -->
+  <ellipse cx="152" cy="317" rx="76" ry="7" fill="#1B3E86" opacity=".35"/>
+  <use href="#box-deep" transform="translate(70,172) scale(1.2)"/>
+
+  <!-- gold sparkles -->
+  <g fill="#FFD34F">
+    <use href="#spark" transform="translate(222,112) scale(1.5)"/>
+    <use href="#spark" transform="translate(244,86) scale(.75)"/>
+    <use href="#spark" transform="translate(207,82) scale(.6)"/>
+    <use href="#spark" transform="translate(86,156) scale(1.05)"/>
+    <use href="#spark" transform="translate(52,232) scale(1.2)"/>
+    <use href="#spark" transform="translate(246,296) scale(.7)"/>
+  </g>
+
+  <!-- snow -->
+  <g fill="#ffffff">
+    <circle cx="24" cy="30" r="2.2" opacity=".85"/>
+    <circle cx="62" cy="58" r="1.5" opacity=".7"/>
+    <circle cx="104" cy="22" r="1.8" opacity=".8"/>
+    <circle cx="188" cy="34" r="1.4" opacity=".7"/>
+    <circle cx="246" cy="24" r="2.4" opacity=".85"/>
+    <circle cx="282" cy="56" r="1.6" opacity=".7"/>
+    <circle cx="36" cy="128" r="1.4" opacity=".6"/>
+    <circle cx="128" cy="112" r="2" opacity=".75"/>
+    <circle cx="170" cy="128" r="1.3" opacity=".6"/>
+    <circle cx="272" cy="128" r="1.9" opacity=".75"/>
+    <circle cx="18" cy="220" r="1.8" opacity=".7"/>
+    <circle cx="276" cy="232" r="1.4" opacity=".6"/>
+    <circle cx="44" cy="258" r="1.2" opacity=".55"/>
+    <circle cx="262" cy="270" r="2.2" opacity=".75"/>
+    <circle cx="112" cy="348" r="1.5" opacity=".6"/>
+    <circle cx="156" cy="372" r="2.1" opacity=".75"/>
+    <circle cx="30" cy="392" r="1.7" opacity=".65"/>
+    <circle cx="198" cy="392" r="1.3" opacity=".55"/>
+    <circle cx="250" cy="372" r="1.6" opacity=".6"/>
+    <circle cx="82" cy="372" r="2.3" opacity=".8"/>
+    <circle cx="148" cy="84" r="1.3" opacity=".55"/>
+    <circle cx="80" cy="96" r="1.1" opacity=".5"/>
+  </g>
+</svg>
